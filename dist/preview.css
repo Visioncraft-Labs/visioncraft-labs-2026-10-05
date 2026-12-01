@@ -112,3 +112,11 @@ html.keyboard-input :is(.btn,.nav-cta,.menu-toggle,.motion-toggle,.software-paus
 .buyer-guide .reading ul{padding-left:24px;margin:14px 0 24px}
 .buyer-guide .reading li{margin-bottom:10px}
 @media(max-width:680px){.buyer-guide{padding:54px 0}.buyer-guide .reading h2{font-size:27px}}
+
+/* Direct enquiry links: quiet editorial styling, visible focus, no visual redesign. */
+.footer-direct-contact{display:flex;flex-direction:column;gap:8px;align-items:flex-start;margin-top:18px}
+.footer-direct-contact a{color:#34482c;font-size:13px;line-height:1.4;text-decoration:underline;text-underline-offset:3px;word-break:break-word}
+.footer-direct-contact a:hover{color:#111b0c}
+.footer-direct-contact a:focus-visible,.hero-whatsapp:focus-visible{outline:3px solid #687c63;outline-offset:4px}
+.hero-ctas .hero-whatsapp{margin-left:0}
+@media(max-width:640px){.footer-direct-contact{flex-direction:row;gap:12px;flex-wrap:wrap}.footer-direct-contact a{font-size:13px}.hero-ctas .hero-whatsapp{padding-inline:6px}}
