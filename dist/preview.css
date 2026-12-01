@@ -103,3 +103,12 @@ html.keyboard-input :is(.btn,.nav-cta,.menu-toggle,.motion-toggle,.software-paus
 .inquiry-form .enquiry-alternative:focus-visible,.inquiry-form .enquiry-copy-brief:focus-visible{outline:3px solid #698860;outline-offset:3px}
 .inquiry-form .enquiry-copy-brief{display:block;width:100%;min-height:42px;padding:8px 10px;background:transparent;border:0;color:#34482c;text-decoration:underline;text-underline-offset:4px;font-size:14px;font-weight:600;cursor:pointer;text-align:center}
 @media(max-width:680px){.inquiry-form .enquiry-alternatives{grid-template-columns:1fr;gap:10px}.inquiry-form .enquiry-alternative{min-height:56px;font-size:16px}.inquiry-form .enquiry-actions-title{font-size:16px}}
+
+/* Additional buyer guidance: preserve the editorial typography and mobile reading width. */
+.buyer-guide{padding:72px 0;border-top:1px solid #cfd2c7;background:#f5f4ef}
+.buyer-guide .reading{max-width:880px;margin-left:0;margin-right:auto}
+.buyer-guide .reading h2{max-width:28ch;margin-top:12px}
+.buyer-guide .reading a:not(.text-link){color:#34482c;text-decoration:underline;text-underline-offset:3px}
+.buyer-guide .reading ul{padding-left:24px;margin:14px 0 24px}
+.buyer-guide .reading li{margin-bottom:10px}
+@media(max-width:680px){.buyer-guide{padding:54px 0}.buyer-guide .reading h2{font-size:27px}}
