@@ -1,5 +1,5 @@
 const form=document.getElementById('projectForm');
-if(form&&form.dataset.backend!=='resend'){
+if(form&&form.dataset.backend!=='resend'&&form.dataset.backend!=='netlify'){
  const clone=form.cloneNode(true);form.replaceWith(clone);
  const requested=new URLSearchParams(location.search).get('project');if(requested==='Etsy')clone.elements.project.value='Etsy seller creative assets';if(requested==='Address12')clone.elements.project.value='Address12 demonstration';
  clone.removeAttribute('data-netlify');clone.removeAttribute('data-backend');
